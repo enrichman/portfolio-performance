@@ -149,6 +149,12 @@
 # Fon.Te.
 
 "FP-FonTe-Dinamico","Fondo Pensione Fon.Te. - Comparto Dinamico","fonte"
+"FP-FonTe-Crescita","Fondo Pensione Fon.Te. - Comparto Crescita","fonte"
+
+# Cometa
+
+"FP-Cometa-Dinamico","Fondo Pensione Cometa - Comparto Dinamico","cometa"
+"FP-Cometa-Reddito","Fondo Pensione Cometa - Comparto Reddito","cometa"
 
 # Priamo
 
